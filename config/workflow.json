@@ -1,0 +1,19 @@
+{
+  "source": "REI Reply",
+  "webhookPath": "/webhook/reireply",
+  "sheetTabs": {
+    "allReplies": "All Replies",
+    "positiveLeads": "Positive Leads",
+    "dnc": "DNC",
+    "mortgageDefaultLeads": "Mortgage Default Leads"
+  },
+  "dncKeywords": [
+    "stop",
+    "remove",
+    "unsubscribe",
+    "quit",
+    "do not contact",
+    "dont contact"
+  ],
+  "notes": "Milestone 1 runs intake engine. Google Sheets and OpenAI advanced extraction are optional."
+}
